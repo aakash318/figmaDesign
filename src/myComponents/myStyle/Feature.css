@@ -1,0 +1,235 @@
+.centrebloom{
+    /* Ellipse 734 */
+
+position: absolute;
+width: 166px;
+height: 166px;
+left: 877px;
+top: 1700px;
+
+background: #FF2020;
+filter: blur(150px);
+
+
+}
+.text{
+    /* Tomorrow should be better than today */
+
+position: absolute;
+width: 724px;
+height: 141px;
+left: 250px;
+top: 1800.5px;
+
+font-family: 'Gerbil';
+font-style: normal;
+font-weight: 400;
+font-size: 56px;
+line-height: 76px;
+/* or 136% */
+
+color: #000000;
+
+
+}
+.para{
+    /* We are a team of strategists, designers communicators, researchers. Togeather, we belive that progress only happens when you refuse to play things safe. */
+
+position: absolute;
+width: 715px;
+height: 108px;
+left: -380px;
+top: 1220.5px;
+
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 36px;
+text-align: left;
+/* or 150% */
+
+color: #000000;
+
+
+}
+.readmore{
+    /* Read more */
+
+position: absolute;
+width: 98px;
+height: 24px;
+left: -650px;
+top: 1400px;
+
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 24px;
+/* identical to box height, or 120% */
+
+color: #000000;
+
+
+}
+.employerimg{
+    /* image 348 */
+position: relative;
+width: 600px;
+height: 600px;
+margin-left: 1300px;
+
+border-radius: 500px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 6;
+
+
+}
+.redbox{
+    /* Polygon 3 */
+
+position: relative;
+width: 274px;
+height: 267px;
+left: 2250px;
+top: -500px;
+
+
+
+
+transform: rotate(-32.03deg);
+
+}
+.newimg{
+    /* image 348 */
+position: relative;
+width: 600px;
+height: 600px;
+
+
+border-radius: 500px;
+z-index: 2;
+/* Inside auto layout */
+
+}
+.triangle-box{
+    /* Polygon 2 */
+
+position: relative;
+width: 274px;
+height: 267px;
+left: -10px;
+top: -1250px;
+z-index: -1;
+
+
+
+
+}
+.triangle2-box{
+    /* Polygon 1 */
+
+position: absolute;
+width: 274px;
+height: 267px;
+left: 800px;
+top: 850px;
+
+
+}
+.red-line{
+    /* Vector 2517 */
+
+position: absolute;
+width: 1439.87px;
+height: 697.6px;
+left: 300px;
+top: -100px;
+z-index: -1;
+
+
+
+
+transform: rotate(3.88deg);
+
+}
+.description{
+    /* See how we can help you progress */
+
+position: absolute;
+width: 648px;
+height: 141px;
+left: 1700px;
+top: 700px;
+
+font-family: 'Gerbil';
+font-style: normal;
+font-weight: 400;
+font-size: 56px;
+line-height: 76px;
+/* or 136% */
+
+color: #000000;
+z-index: 2;
+
+
+}
+.g-box{
+    /* Rectangle 657 */
+
+position: absolute;
+width: 150px;
+height: 50px;
+left:1600px;
+top: 650px;
+
+
+border-radius: 100px;
+
+}
+.para1{
+    /* We add a layer of fearless insights and action that allows change makers to accelerate their progress in areas such as brand, design digital, comms and social research. */
+
+position: absolute;
+width: 693px;
+height: 108px;
+left: 1650px;
+top: 850px;
+
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 36px;
+/* or 150% */
+
+color: #000000;
+
+
+}
+.readmore1{
+    /* Read more */
+
+position: absolute;
+display: flex;
+width: 98px;
+height: 24px;
+left: 1750px;
+top: 1000px;
+
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 24px;
+/* identical to box height, or 120% */
+
+color: #000000;
+
+
+}

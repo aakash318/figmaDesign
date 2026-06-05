@@ -1,0 +1,243 @@
+* {
+    transition: all 0.3s ease;
+}
+.text1{
+    /* What we can offer you! */
+
+position: absolute;
+width: 831px;
+height: 232px;
+left: 161px;
+top: 5000px;
+
+font-family: 'Gerbil';
+font-style: normal;
+font-weight: 400;
+font-size: 100px;
+line-height: 116px;
+/* or 116% */
+
+color: #000000;
+
+
+}
+.group1{
+    /* Group 352 */
+
+position: absolute;
+width: 1600px;
+height: 180px;
+left: 161px;
+top: 5300px;
+
+
+}
+.group2{
+    /* Group 353 */
+
+position: absolute;
+width: 1600px;
+height: 148px;
+left: 161px;
+top: 5450px;
+
+
+
+}
+.group3{
+    /* Group 354 */
+
+position: absolute;
+width: 1600px;
+height: 170px;
+left: 161px;
+top: 5600px;
+
+
+
+}
+.quantity{
+    /* We talk about our weight */
+
+position: absolute;
+width: 882px;
+height: 116px;
+left: 500px;
+top: 8px;
+
+font-family: 'Gerbil';
+font-style: normal;
+font-weight: 400;
+font-size: 56px;
+line-height: 116px;
+/* identical to box height, or 207% */
+
+color: #000000;
+
+
+}
+.content{
+    /* Delta faucet content, social, digital */
+
+position: absolute;
+width: 273px;
+height: 84px;
+left: 30px;
+top: 12px;
+
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 400;
+font-size: 30px;
+line-height: 42px;
+/* or 140% */
+
+color: #000000;
+
+
+}
+.line{
+    /* Line 65 */
+
+position: absolute;
+width: 1600px;
+height: 0px;
+left: 161px;
+top: 5250px;
+
+
+}
+
+.line3{
+    /* Line 65 */
+
+position: absolute;
+width: 1600px;
+height: 0px;
+left: 161px;
+top: 5600px;
+
+
+}
+.textdesc{
+    /* What our customer says About Us */
+
+position: absolute;
+width: 666px;
+height: 132px;
+left: 1500px;
+top: 6200px;
+
+font-family: 'Gerbil';
+font-style: normal;
+font-weight: 400;
+font-size: 56px;
+line-height: 66px;
+/* or 118% */
+text-align: center;
+letter-spacing: -0.025em;
+
+color: #000000;
+
+
+
+}
+.guypic{
+    /* Ellipse 263 */
+
+position: absolute;
+width: 125px;
+height: 123px;
+left: 161px;
+top: 6300px;
+
+
+
+}
+.guypic1{
+    /* Ellipse 266 */
+
+position: absolute;
+width: 74px;
+height: 74px;
+left: 71px;
+top: 6800px;
+
+
+}
+.guypic2{
+    /* Ellipse 268 */
+
+position: absolute;
+width: 216px;
+height: 216px;
+left: 350px;
+top: 7100px;
+border-radius: 50%;
+object-fit: cover;
+
+
+
+}
+
+
+.guypic3{
+    /* Ellipse 267 */
+
+position: absolute;
+width: 123px;
+height: 123px;
+left: 38px;
+top: 7600px;
+
+background: url();
+
+}
+.textblock{
+    /* msg */
+
+position: absolute;
+width: 879px;
+height: 358px;
+left: 800px;
+top: -1000px;
+
+
+}
+.guypic4{
+    /* Ellipse 270 */
+
+position: absolute;
+width: 146px;
+height: 146px;
+left: 3300px;
+top:-1250px;
+
+
+}
+.guypic5{
+    /* Ellipse 264 */
+
+position: absolute;
+width: 90px;
+height: 90px;
+left: 3000px;
+top: -1110px;
+
+
+}
+.guypic6{
+    position: absolute;
+width: 90px;
+height: 90px;
+left: 3020px;
+top: -800px;
+
+}
+.guypic7{
+       position: absolute;
+width: 90px;
+height: 90px;
+left: 3020px;
+top: -500px;
+}

@@ -1,0 +1,284 @@
+
+.hero {
+/* hero section */
+
+width: 1844px;
+height: 1011px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+
+
+}
+
+
+
+
+h1{
+
+position: absolute;
+width: 1305px;
+height: 378px;
+left: 308px;
+top: 243px;
+
+font-family: 'Gerbil';
+font-style: normal;
+font-weight: 400;
+font-size: 100px;
+line-height: 126px;
+/* or 126% */
+text-align: center;
+
+color: #000000;
+z-index: 2;
+
+
+
+
+}
+p{
+/* We are a team of strategists, designers communicators, researchers. Togeather, we belive that progress only hghappens when you refuse to play things safe. */
+
+position: absolute;
+width: 831px;
+height: 72px;
+left: 545px;
+top: 700px;
+
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 36px;
+/* or 150% */
+text-align: center;
+
+color: #000000;
+
+
+
+
+
+}
+.purple-shape{
+/* Ellipse 736 */
+
+width: 155.75658016048595;
+height: 155.75658016048595;
+margin-left: 1700px;
+margin-top: 385.21px;
+angle: 60 deg;
+opacity: 1;
+top: 385.21px;
+left: 1594.06px;
+
+
+
+
+}
+.pink-shape{
+    /* Rectangle 657 */
+
+position: absolute;
+width: 405px;
+height: 137px;
+margin-left: 1235px;
+margin-top: -60px;
+
+background: #FFC2EA;
+border-radius: 100px;
+
+}
+vector1{
+    /* Vector 5 */
+
+position: absolute;
+width: 594px;
+height: 50px;
+left: 666px;
+top: 400px;
+
+
+
+
+}
+.green-box{
+    /* Rectangle 658 */
+
+position: absolute;
+width: 456px;
+height: 109px;
+left: 561px;
+top: 570px;
+
+background: #D7EEDD;
+border-radius: 100px;
+
+}
+.circle1{
+
+
+/* Ellipse 261 */
+
+position: absolute;
+width: 226px;
+height: 226px;
+left: 199px;
+top: 940px;
+ overflow:hidden; 
+
+border: 8px solid #FFFFFF;
+border-radius: 50%;
+
+
+
+}
+.circle1 img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+
+}
+
+.circle2{
+    /* Ellipse 262 */
+
+position: absolute;
+width: 226px;
+height: 226px;
+left: 38px;
+top: 996px;
+background: url(/public/img1.png);
+border: 8px solid #FFFFFF;
+border-radius: 50%;
+}
+.circle3{
+    /* Ellipse 255 */
+
+position: absolute;
+width: 226px;
+height: 226px;
+left: 553px;
+top: 801px;
+
+background: url(/public/image3.png);
+border: 8px solid #FFFFFF;
+border-radius: 50%;
+
+}
+.cirlce3 img{
+    width: 100%;
+    height: 100%;
+}
+.circle4{
+/* Ellipse 256 */
+
+position: absolute;
+width: 226px;
+height: 227px;
+left: 677px;
+top: 1027px;
+
+background: url();
+
+
+
+
+}
+.circle4 img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+
+}
+
+.circle5{
+/* Ellipse 257 */
+
+position: absolute;
+width: 225px;
+height: 227px;
+left: 977px;
+top: 856px;
+
+
+
+
+
+
+}
+.circle5 img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+
+}
+.circle6{
+/* Ellipse 258 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 226px;
+height: 226px;
+left: 1144px;
+top: 940px;
+
+
+
+}
+.circle6 img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+
+}
+.circle7{
+/* Ellipse 259 */
+
+position: absolute;
+width: 226px;
+height: 226px;
+left: 1414px;
+top: 801px;
+
+background: url();
+
+
+}
+.circle7 img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+
+}
+.circle8{
+/* Ellipse 260 */
+
+position: absolute;
+width: 226px;
+height: 227px;
+left: 1656px;
+top: 960px;
+
+
+
+}
+.circle8 img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+
+}

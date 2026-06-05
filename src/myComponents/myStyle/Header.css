@@ -1,0 +1,180 @@
+* {
+    transition: all 0.3s ease;
+}
+
+.header {
+/* navbar */
+
+width: 1920px;
+height: 100px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+}
+
+.logo {
+   /* Elementum */
+
+position: absolute;
+width: 201px;
+height: 46px;
+left: 160px;
+top: 27px;
+
+font-family: 'Gerbil';
+font-style: normal;
+font-weight: 400;
+font-size: 28px;
+line-height: 46px;
+/* identical to box height, or 164% */
+text-align: center;
+
+color: #000000;
+
+
+}
+
+
+
+
+
+.FAQ{
+    /* FAQ`s */
+
+position: absolute;
+width: 43px;
+height: 24px;
+left: 1184px;
+top: 38px;
+
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 24px;
+/* identical to box height, or 133% */
+
+color: #000000;
+
+
+}
+.home{/* Home */
+
+position: absolute;
+width: 49px;
+height: 24px;
+left: 694px;
+top: 38px;
+
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 24px;
+/* identical to box height, or 133% */
+text-align: center;
+
+color: #000000;
+
+
+
+}
+.contact{
+    /* Contact */
+
+position: absolute;
+width: 65px;
+height: 24px;
+left: 1055px;
+top: 38px;
+
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 24px;
+/* identical to box height, or 133% */
+
+color: #000000;
+
+
+}
+.services{
+    /* Services */
+
+position: absolute;
+width: 68px;
+height: 24px;
+left: 923px;
+top: 38px;
+
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 24px;
+/* identical to box height, or 133% */
+
+color: #000000;
+
+
+}
+.studio{
+    /* Studio */
+
+position: absolute;
+width: 52px;
+height: 24px;
+left: 807px;
+top: 38px;
+
+font-family: 'Satoshi';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 24px;
+/* identical to box height, or 133% */
+
+color: #000000;
+
+
+}
+.menu-btn{
+    /* Component 126 */
+
+position: absolute;
+width: 45.36px;
+height: 10.5px;
+left: 1715px;
+top: 45px;
+
+
+}
+.line1{
+    /* Line 22 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 100%;
+bottom: 0%;
+
+border: 2px solid #000000;
+
+}
+.line2{
+    /* Line 21 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 100%;
+
+border: 2px solid #000000;
+
+}
